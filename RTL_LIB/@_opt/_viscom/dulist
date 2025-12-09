@@ -1,0 +1,4 @@
+1 9 Adder1bit 4 fast 28 /home/theo/test_vsim/RTL_LIB 0 0 0 0 28 0
+1 9 FullAdder 4 fast 28 /home/theo/test_vsim/RTL_LIB 0 0 0 0 107 0
+1 10 Multiplier 4 fast 28 /home/theo/test_vsim/RTL_LIB 0 0 0 0 256 0
+1 13 tb_multiplier 4 fast 28 /home/theo/test_vsim/RTL_LIB 0 0 0 0 48 0

@@ -1,0 +1,79 @@
+# //  Questa Sim-64
+# //  Version 2025.2 linux_x86_64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# ** Note: (vsim-220) '/cao/Softs/mentor/questasim2025/questasim/linux_x86_64/../modelsim.ini' is used as the ini file.
+# vsim -vopt -printsimstats -voptargs="+acc" -do "wave/wave.do" -lib RTL_LIB tb_multiplier 
+# Start time: 19:05:58 on Nov 28,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vopt-220) '/cao/Softs/mentor/questasim2025/questasim/linux_x86_64/../modelsim.ini' is used as the ini file.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.tb_multiplier(fast)
+# Loading work.Multiplier(fast)
+# Loading work.FullAdder(fast)
+# Loading work.Adder1bit(fast)
+# wave/wave.do
+# invalid command name "wave/wave.do"
+run 10us 
+# a=00000001, b=00000001, o=0000000000000001
+# a=11111111, b=00000001, o=1111111111111111
+# a=00000100, b=00001010, o=0000000000101000
+# a=00001000, b=00000110, o=0000000000110000
+# a=11011000, b=11110111, o=0000000101101000
+# a=00011111, b=11111001, o=1111111100100111
+add wave -position insertpoint  \
+sim:/tb_multiplier/multiplier/a \
+sim:/tb_multiplier/multiplier/b \
+sim:/tb_multiplier/multiplier/o
+restart
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_multiplier(fast)
+# Loading work.Multiplier(fast)
+# Loading work.FullAdder(fast)
+# Loading work.Adder1bit(fast)
+run
+# a=00000001, b=00000001, o=0000000000000001
+# a=11111111, b=00000001, o=1111111111111111
+# a=00000100, b=00001010, o=0000000000101000
+# a=00001000, b=00000110, o=0000000000110000
+# a=11011000, b=11110111, o=0000000101101000
+# a=00011111, b=11111001, o=1111111100100111
+# Memory Statistics                         
+#     mem: size of vopt process (VSZ)            452.23 Mb
+#     mem: size after elab (VSZ)                 484.66 Mb
+#     mem: size during sim (VSZ)                 484.66 Mb
+# Vopt Time                                 
+#    vopt: wall time                               0.29 s
+#    vopt: cpu time                                0.21 s
+# Elaboration Time                          
+#    elab: wall time                               0.02 s
+#    elab: cpu time                                0.02 s
+# Simulation Time                           
+#     sim: wall time                               0.00 s
+#     sim: cpu time                                0.00 s
+#     log: wall time                               0.00 s
+#     log: cpu time                                0.00 s
+# Tcl Command Time                          
+#     cmd: wall time                              38.79 s
+#     cmd: cpu time                                0.03 s
+# Total Time                                
+#   total: wall time                              39.10 s
+#   total: cpu time                                0.26 s
+# HDL Simulation time                              100 ns
+# 
+# End time: 19:07:17 on Nov 28,2025, Elapsed time: 0:01:19
+# Errors: 0, Warnings: 1
